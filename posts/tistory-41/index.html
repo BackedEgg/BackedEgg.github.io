@@ -1,0 +1,85 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Raw_Egg의 개발·보안 학습 기록"><meta name="theme-color" content="#fff9ed"><title>OWASP KOREA 후기.. · Raw_Egg</title><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../egg-extra.css"><script src="../../app.js" defer></script></head><body><a class="skip" href="#main">본문으로 건너뛰기</a><aside class="rail"><a class="logo" href="../../" aria-label="Raw_Egg 홈"><span class="logo-shape"><i></i></span><span>Raw_Egg<span class="period">.</span></span></a><nav class="rail-nav" aria-label="주 메뉴"><a  href="../../">Home</a><a aria-current="page" href="../../archive/">Records</a><a  href="../../categories/">Categories</a><a  href="../../about/">About</a></nav><div class="rail-bottom"><span>make me baked<span class="period">.</span></span><button class="theme" type="button" aria-label="색상 모드 전환">◐ <span>Dark</span></button></div></aside><header class="mobile-head"><a href="../../">🥚 Raw_Egg.</a><button class="menu" type="button" aria-expanded="false" aria-label="메뉴 열기">☰</button></header><main id="main" class="main"><article class="article"><a class="back" href="../../archive/">← 기록으로</a><header class="article-head"><span class="kicker">2026-12-04 · RECORD</span><h1>OWASP KOREA 후기..</h1><p>OWASP KOREA 행사를 위해 움직였다.. 지방러에게 서울은 너무나 멀었다.. 새벽 4시에 출발해 겨우 9시 30분에 도착할 수 있었다. 서울을 혼자 처음와봐서 그런가 서울역의 크기를 보고 놀랐…</p></header><div class="article-body"><p>OWASP KOREA 행사를 위해 움직였다..</p>
+<p>지방러에게 서울은 너무나 멀었다..</p>
+<p>새벽 4시에 출발해 겨우 9시 30분에 도착할 수 있었다.</p>
+<p>&nbsp;</p>
+<p>서울을 혼자 처음와봐서 그런가 서울역의 크기를 보고 놀랐다</p>
+<p></p><figure><span><img src="image-1.png"></span></figure>
+<p></p>
+<p>AI 기술의 발전도 직접 눈으로 보니 신기했다..</p>
+<p>&nbsp;</p>
+<p>들어가보니 정말 많은 세션들이 준비되어있었다.</p>
+<p></p><figure><span><img src="image-2.png"></span><figcaption>템플릿을 받고 언제 무엇을 들을지 표시해놓았지만 돌아다니다보니 눈이 돌아가 크게 의미는 없었다.</figcaption>
+</figure>
+<p></p>
+<p>리젠시홀에서는 메인 세션들이 진행이 되었고 갤럭시홀에서는 KUCIS의 세션들이 진행되고 있었다.</p>
+<p>&nbsp;</p>
+<p>그거 말고도 입구?쪽에 해키토키부스의 세션도 진행되고 있었다.</p>
+<p></p><figure><span><img src="image-3.png"></span></figure>
+<p></p>
+<p>나는 이 해키토키 부스도 굉장히 재미있게 들었는데 가장 흥미롭게 들었던건 <a href="https://www.anthropic.com/research/formal-verification">Anthropic의 연구</a>였다.</p>
+<p>&nbsp;</p>
+<p><span>내용은 LLM이 코드에 특정 버그가 없음을 수학으로 증명하는 일을 실제 소프트웨어 규모에서 해낼 수 있게 만들었다는 내용이었다.</span></p>
+<p><span>처음에 봤을 때는 조금 당황스러웠다. AI가 코드를 작성하고 버그를 찾는다는 이야기는 익숙하다. 그런데 프로그램이 안전하다는 것을 수학적으로&nbsp;</span><span>증명</span><span>한다? 이게 가능한가?</span></p>
+<p>&nbsp;</p>
+<p><span>보통 프로그램을 검사할 때는 여러 입력을 넣어 본다. 이미지 파일을 읽는 프로그램이라면 정상 이미지뿐 아니라 일부가 깨진 이미지, 크기가 아주 큰 이미지 등을 넣어 보고 오류가 나는지 확인할 수 있다. </span><span>이런 방식으로 수많은 입력을 자동 생성해 버그를 찾는 방법을 퍼징(Fuzzing)이라고 한다. </span><span>하지만 아무리 많이 실행해 봐도 시험하지 않은 입력은 남는다. 1조 번 테스트해서 문제가 없었다고 해도, 1조 1번째 입력에서 문제가 생길 수가 있다.</span></p>
+<p><span>형식 검증(Formal Verification)은 여기서 한 단계 더 나아간다. 프로그램과 확인할 조건을 수학적으로 표현한 뒤, 정해진 범위의 </span><span>모든</span><span> 입력에서 그 조건이 성립함을 증명하려는 방법이다.</span></p>
+<p><span>예를 들면 이런 식이다.</span></p>
+<blockquote>
+<p><span>“이 프로그램의 특정 기능은 64MB 미만의 어떤 입력을 받아도 충돌하지 않는다.”<br></span></p>
+</blockquote>
+<p>&nbsp;</p>
+<p><span>(물론 먼저 </span><span>무엇을 증명할지</span><span> 정확하게 정해야 했었다.)</span><span></span></p>
+<p>&nbsp;</p>
+<p>아직 막 연구가 많이 되고 그런건 아니고 앞으로 이제 막 시작한 연구인것 같긴했다. 그렇지만 아이디어 자체가 신기했다.</p>
+<p><span>평소에 보안 제품에 대해서 설명을 들을때 취약점을 분석하고, 찾고 ~~ 이런식의 설명들을 들었고 나도 거기에 익숙해졌는데 수학적으로 취약점이 없음을 증명한다니.. 말이 되나 싶으면서도 클로드가 리만가설을 증명한 지금 말이 안될건 뭔가 싶었다.</span></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>부스도 재밌게 보았는데 확실히 AI보안에 대한 제품들이 많이 나오는것 같다.</p>
+<p>AI의 가드레일에 대한 제품을 파는것 같은데 좀 흥미로웠다.</p>
+<p>가드레일이 강하면 사용자의 편리성과 자율성이 떨어질것이고 그렇다고 가드레일을 약하게 하면 보안이슈가 생길 수 있으니 난감한것 같다.</p>
+<p>&nbsp;</p>
+<p></p><figure><span><img src="image-4.png"></span></figure>
+<p></p>
+<p>같은맥락으로 메인세션으로 진행되었던 AI Agent Security 도 재미있게 들었다.</p>
+<p>가장 흥미로웠던 부분은 Agent를 통제하는 시점이 하나가 아니었다는것이다.</p>
+<table>
+<tbody>
+<tr>
+<td>위치</td>
+<td>하는일</td>
+<td>살펴볼 대상</td>
+</tr>
+<tr>
+<td><span>단말 정책</span></td>
+<td><span>Agent의 실행 환경과 권한 제한</span></td>
+<td>deny<span> 규칙, 권한 확인 생략 옵션, 샌드박스, 허용된 MCP 서버</span></td>
+</tr>
+<tr>
+<td><span>Hook</span></td>
+<td><span>Agent의 특정 동작 전후에 검사 실행</span></td>
+<td><span>도구 호출 전 차단, 호출 후 기록</span></td>
+</tr>
+<tr>
+<td><span>LLM Gateway</span></td>
+<td><span>모델 API 호출을 중계</span></td>
+<td><span>사용자·키별 접근 권한, 허용 모델, 사용량, 요청 검사</span></td>
+</tr>
+<tr>
+<td><span>Guardrail</span></td>
+<td><span>입력·출력 내용 검사</span></td>
+<td><span>민감정보 마스킹, 정책 위반 탐지</span></td>
+</tr>
+<tr>
+<td><span>MCP Gateway</span></td>
+<td><span>외부 도구 연결을 중앙 관리</span></td>
+<td><span>허용 서버와 도구, 호출 권한, 호출 기록</span></td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>다녀오고나서</h3>
+<p>사실 정신이 없기도 했고 듣는것만으로도 어려워서 필기를 많이 못했다.</p>
+<p>여러 세션 중에 무엇을 들어야할지도 모르겠어서 좀 방황을 했었고,&nbsp; 무엇을 질문해야할지도 감을 못잡아서 좀 아쉬웠다. 공부가 절실히 필요한것 같다고 느꼈다. 그리고 '딸깍'이라는 말에 대해서도 좀 생각해보게 된 것 같다.</p>
+<p>막상 AI를 이용해서 돈을 벌고 있고 잘 사용하고 있는 사람들은 전문지식이 없는 사람들이 아니라 이미 이 분야에서 전문가인 사람들이었다. 기본기의 중요성을 눈으로 보고 온 하루였다.</p></div><p class="source-note">원문: <a href="https://ms-egg.tistory.com/41" target="_blank" rel="noopener noreferrer">Tistory ↗</a></p><a class="back" href="../../archive/">← 기록으로</a></article><footer><span>© 2026 Raw_Egg</span><a href="https://github.com/BackedEgg" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer></main></body></html>
