@@ -1,0 +1,11 @@
+{
+  "title": "Fuzzer와 Fuzzing",
+  "date": "2026-12-04",
+  "category": "blog-docs",
+  "excerpt": "Fuzzing이란? 퍼징(Fuzzing)은 프로그램에 많은 입력을 자동으로 넣어 보면서 예상하지 못한 동작을 찾는 테스트 방법이다. 이미지 파일을 읽는 프로그램이라면 정상 파일만 넣는 것이 아니라 …",
+  "previewTitle": "Fuzzer와 Fuzzing",
+  "previewExcerpt": "Fuzzing이란? 퍼징(Fuzzing)은 프로그램에 많은 입력을 자동으로 넣어 보면서 예상하지 못한 동작을 찾는 테스트 방법이다. 이미지 파일을 읽는 프로그램이라면 정상 파일만 넣는 것이 아니라 …",
+  "tags": [],
+  "source": "https://ms-egg.tistory.com/42",
+  "sourceCategory": ""
+}
